@@ -1,0 +1,46 @@
+60 workbooks, second set
+
+Check                                      Planted  Caught  False alarms  per workbook
+Error value                                      7       7             0          0.00
+Total that misses or repeats rows               39      36            10          0.17
+Typed number among formulas                     28      28             0          0.00
+Formula that breaks the pattern                 22      19            11          0.18
+Number stored as text                           11      11             0          0.00
+Lookup that can pick the wrong row               4       4             0          0.00
+Saved result doesn't match its formula          11      11             0          0.00
+Different units in one column                    0       0             0          0.00
+Date stored as text                              1       1             0          0.00
+Depends on another workbook                      1       1             0          0.00
+Hidden cells that count                         12      12             0          0.00
+Same number typed into many formulas             1       1             0          0.00
+All                                            137     131            21          0.35
+
+Workbooks with no planted mistake: 5, of which 5 came back empty.
+False alarms marked “check first”: 21
+MISSED  second_05_three_year_plan  total  Plan!P7
+FALSE   second_05_three_year_plan  total  Plan!B7, C7, D7, E7 and 8 more: This total leaves out B3 (Income), worth 26,000. The same goes for C7, D7, E7, F7 and 7 more.
+FALSE   second_05_three_year_plan  pattern  Plan!I6: This formula isn't the same as the ones on either side of it: =G6*(1+Workings!$B$1) It gives 1,408. Theirs would give 8,043.
+MISSED  second_07_rent_roll  pattern  Units!D9
+MISSED  second_08_wear_and_tear  total  Machines!L3
+FALSE   second_08_wear_and_tear  pattern  Machines!L3: This formula isn't the same as the ones on either side of it: =SUM(D3:J3)
+MISSED  second_11_three_year_plan  total  Plan!P7
+FALSE   second_11_three_year_plan  total  Plan!B7, C7, D7, E7 and 8 more: This total leaves out B3 (Income), worth 20,000. The same goes for C7, D7, E7, F7 and 7 more.
+FALSE   second_11_three_year_plan  pattern  Plan!I6: This formula isn't the same as the ones on either side of it: =G6*(1+Workings!$B$1) It gives 2,534. Theirs would give 12,182.
+FALSE   second_17_three_year_plan  total  Plan!B7, C7, D7, E7 and 8 more: This total leaves out B3 (Income), worth 37,500. The same goes for C7, D7, E7, F7 and 7 more.
+FALSE   second_17_three_year_plan  pattern  Plan!I6: This formula isn't the same as the ones on either side of it: =G6*(1+Workings!$B$1) It gives 1,633. Theirs would give 9,330.
+MISSED  second_19_rent_roll  pattern  Units!D11
+FALSE   second_23_three_year_plan  total  Plan!B7, C7, D7, E7 and 8 more: This total leaves out B3 (Income), worth 35,500. The same goes for C7, D7, E7, F7 and 7 more.
+FALSE   second_23_three_year_plan  pattern  Plan!I6: This formula isn't the same as the ones on either side of it: =G6*(1+Workings!$B$1) It gives 1,295. Theirs would give 7,399.
+FALSE   second_29_three_year_plan  total  Plan!B7, C7, D7, E7 and 8 more: This total leaves out B3 (Income), worth 29,500. The same goes for C7, D7, E7, F7 and 7 more.
+FALSE   second_29_three_year_plan  pattern  Plan!I6: This formula isn't the same as the ones on either side of it: =G6*(1+Workings!$B$1) It gives 3,097. Theirs would give 17,694.
+FALSE   second_35_three_year_plan  total  Plan!B7, C7, D7, E7 and 7 more: This total leaves out B3 (Income), worth 47,000. The same goes for C7, D7, E7, F7 and 6 more.
+FALSE   second_35_three_year_plan  pattern  Plan!I6: This formula isn't the same as the ones on either side of it: =G6*(1+Workings!$B$1) It gives 2,928. Theirs would give 14,077.
+MISSED  second_37_rent_roll  pattern  Units!D7
+FALSE   second_41_three_year_plan  total  Plan!B7, C7, D7, E7 and 7 more: This total leaves out B3 (Income), worth 40,500. The same goes for C7, D7, E7, F7 and 6 more.
+FALSE   second_41_three_year_plan  pattern  Plan!I6: This formula isn't the same as the ones on either side of it: =G6*(1+Workings!$B$1) It gives 675.70. Theirs would give 3,861.
+FALSE   second_47_three_year_plan  total  Plan!B7, C7, D7, E7 and 8 more: This total leaves out B3 (Income), worth 42,000. The same goes for C7, D7, E7, F7 and 7 more.
+FALSE   second_47_three_year_plan  pattern  Plan!I6: This formula isn't the same as the ones on either side of it: =G6*(1+Workings!$B$1) It gives 1,802. Theirs would give 10,295.
+FALSE   second_53_three_year_plan  total  Plan!B7, C7, D7, E7 and 8 more: This total leaves out B3 (Income), worth 21,000. The same goes for C7, D7, E7, F7 and 7 more.
+FALSE   second_53_three_year_plan  pattern  Plan!I6: This formula isn't the same as the ones on either side of it: =G6*(1+Workings!$B$1) It gives 3,322. Theirs would give 18,981.
+FALSE   second_59_three_year_plan  total  Plan!B7, C7, D7, E7 and 8 more: This total leaves out B3 (Income), worth 35,000. The same goes for C7, D7, E7, F7 and 7 more.
+FALSE   second_59_three_year_plan  pattern  Plan!I6: This formula isn't the same as the ones on either side of it: =G6*(1+Workings!$B$1) It gives 1,239. Theirs would give 7,078.
